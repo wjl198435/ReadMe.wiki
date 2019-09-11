@@ -6,10 +6,10 @@ https://blog.csdn.net/chengyq116/article/details/93765723
   sudo apt-get --purge remove nvidia*
   sudo apt autoremove
 ```
-##To remove CUDA Toolkit:
+## To remove CUDA Toolkit:
 ### $ sudo apt-get --purge remove "*cublas*" "cuda*"
 ## To remove NVIDIA Drivers:
-###$ sudo apt-get --purge remove "*nvidia*"
+### $ sudo apt-get --purge remove "*nvidia*"
 
 ## 1.安装Nvidia driver 
  ###   System Setting -> SoftWare&Updates-> Additions Driver ->Nvidia corporation
