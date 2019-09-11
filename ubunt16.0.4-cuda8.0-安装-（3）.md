@@ -7,6 +7,12 @@
 ## 3.安装cudnn 7.1.4.18-1 for cuda8.0()
   ###  3.1 身份验证登陆：https://developer.nvidia.com/rdp/cudnn-archive
   ###  3.2选择 Download cuDNN v7.1.4 (May 16, 2018), for CUDA 8.0
+          ```
+            libcudnn7_7.1.4.18-1+cuda8.0_amd64.deb
+            libcudnn7-dev_7.1.4.18-1+cuda8.0_amd64.deb
+            libcudnn7-doc_7.1.4.18-1+cuda8.0_amd64.deb
+
+          ```
 
 ## 4.验证安装：
    ### 4.1.nvidia-smi
