@@ -1,6 +1,6 @@
  ![版本匹配](https://github.com/wjl198435/Ubuntu16.04-Pytorch-GPU.Readme/blob/master/gpu-cuda-driver%20version_match.png)
 
-# 手动安装
+# 手动安装（https://blog.csdn.net/beizhengren/article/details/82865330）
 ## 下载nvidia驱动
    https://www.nvidia.cn/content/DriverDownload-March2009/confirmation.php?url=/XFree86/Linux-x86_64/384.59/NVIDIA-Linux-x86_64-384.59.run&lang=cn&type=geforcem
 
