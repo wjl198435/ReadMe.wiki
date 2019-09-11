@@ -1,4 +1,4 @@
-[驱动版本匹配](![](/home/jack/Downloads/gpu-cuda-driver version_match.png))
+[驱动版本匹配] ![版本匹配](https://github.com/wjl198435/Ubuntu16.04-Pytorch-GPU.Readme/blob/master/gpu-cuda-driver%20version_match.png)
 ## 1.安装Nvidia driver 
  ###   System Setting -> SoftWare&Updates-> Additions Driver ->Nvidia corporation
 
