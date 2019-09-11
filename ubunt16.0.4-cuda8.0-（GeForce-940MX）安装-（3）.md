@@ -18,6 +18,9 @@ https://blog.csdn.net/chengyq116/article/details/93765723
 ## To remove NVIDIA Drivers:
 ### $ sudo apt-get --purge remove "*nvidia*"
 
+### 启动界面 
+    ### sudo service lightdm restart
+
 # 界面安装
 ## 1.安装Nvidia driver 
  ###   System Setting -> SoftWare&Updates-> Additions Driver ->Nvidia corporation
