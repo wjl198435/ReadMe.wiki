@@ -1,4 +1,6 @@
- ![版本匹配](https://github.com/wjl198435/Ubuntu16.04-Pytorch-GPU.Readme/blob/master/gpu-cuda-driver%20version_match.png)
+# https://blog.csdn.net/qq_33200967/article/details/80689543 
+
+![版本匹配](https://github.com/wjl198435/Ubuntu16.04-Pytorch-GPU.Readme/blob/master/gpu-cuda-driver%20version_match.png)
 
 # 手动安装（https://blog.csdn.net/beizhengren/article/details/82865330）
 ## 下载nvidia驱动
