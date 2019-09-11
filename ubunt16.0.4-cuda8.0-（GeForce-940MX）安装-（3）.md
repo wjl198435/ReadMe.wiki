@@ -1,6 +1,10 @@
  ![版本匹配](https://github.com/wjl198435/Ubuntu16.04-Pytorch-GPU.Readme/blob/master/gpu-cuda-driver%20version_match.png)
+
+# 手动安装
 ## 下载nvidia驱动
    https://www.nvidia.cn/content/DriverDownload-March2009/confirmation.php?url=/XFree86/Linux-x86_64/384.59/NVIDIA-Linux-x86_64-384.59.run&lang=cn&type=geforcem
+
+sudo ./NVIDIA-Linux-x86_64-384.111.run -no-x-check -no-nouveau-check -no-opengl-files
 
 ### 最新完整连接：
 https://blog.csdn.net/chengyq116/article/details/93765723
@@ -14,6 +18,7 @@ https://blog.csdn.net/chengyq116/article/details/93765723
 ## To remove NVIDIA Drivers:
 ### $ sudo apt-get --purge remove "*nvidia*"
 
+# 界面安装
 ## 1.安装Nvidia driver 
  ###   System Setting -> SoftWare&Updates-> Additions Driver ->Nvidia corporation
 
@@ -64,4 +69,3 @@ if __name__ == "__main__":
 
 
    
-
