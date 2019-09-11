@@ -19,7 +19,7 @@ custom_channels:
 ```
 
 ## 3.导入环境：
-  ###python36_pytorch0.4.1_cuda8.0.yml
+  ### python36_pytorch0.4.1_cuda8.0.yml
 
 ```
 name: CenterNet
