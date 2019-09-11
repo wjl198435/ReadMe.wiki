@@ -1,7 +1,7 @@
-1.安装Nvidia driver 
-    System Setting -> SoftWare&Updates-> Additions Driver ->Nvidia corporation
+# 1.安装Nvidia driver 
+ #   System Setting -> SoftWare&Updates-> Additions Driver ->Nvidia corporation
 
-2.安装cuda8.0 - CUDA Toolkit 8.0 GA2  (https://developer.nvidia.com/cuda-toolkit-archive)
+# 2.安装cuda8.0 - CUDA Toolkit 8.0 GA2  (https://developer.nvidia.com/cuda-toolkit-archive)
      2.1.cuda-repo-ubuntu1604-8-0-local-cublas-performance-update_8.0.61-1_amd64.deb
      2.2.cuda-repo-ubuntu1604-8-0-local-ga2_8.0.61-1_amd64.deb
 3.安装cudnn 7.1.4.18-1 for cuda8.0()
