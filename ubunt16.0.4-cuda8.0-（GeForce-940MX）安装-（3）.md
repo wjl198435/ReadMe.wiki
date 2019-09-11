@@ -1,6 +1,15 @@
  ![版本匹配](https://github.com/wjl198435/Ubuntu16.04-Pytorch-GPU.Readme/blob/master/gpu-cuda-driver%20version_match.png)
 ### 最新完整连接：
 https://blog.csdn.net/chengyq116/article/details/93765723
+## 0.卸载nvidia驱动
+```
+  sudo apt-get --purge remove nvidia*
+  sudo apt autoremove
+```
+##To remove CUDA Toolkit:
+### $ sudo apt-get --purge remove "*cublas*" "cuda*"
+## To remove NVIDIA Drivers:
+###$ sudo apt-get --purge remove "*nvidia*"
 
 ## 1.安装Nvidia driver 
  ###   System Setting -> SoftWare&Updates-> Additions Driver ->Nvidia corporation
