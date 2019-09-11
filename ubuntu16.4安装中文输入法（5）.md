@@ -13,22 +13,23 @@ Chinese语言包安装
 ibus输入法安装
 
 在中文语言包安装完成后，就需要安装ibus输入法了，需要在Terminal中输入：
-
+```
 sudo apt-get install ibus ibus-clutter ibus-gtk ibus-gtk3 ibus-qt4
- 
+``` 
 
 来安装ibus框架。用
-
+```
 im-config -s ibus
+```
  
 切换到ibus框架。再安装拼音引擎：
-
+```
 sudo apt-get install ibus-pinyin
- 
+```
 再调出ibus Preference来添加该拼音输入法：
-
+```
 sudo ibus-setup
- 
+``` 
 在弹出对话框中 
 这里写图片描述 
 添加Chinese-Pinyin输入法。这样, ibus 拼音输入法就安装配置好了。
