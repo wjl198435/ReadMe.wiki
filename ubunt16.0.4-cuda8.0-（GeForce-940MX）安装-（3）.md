@@ -1,3 +1,4 @@
+[驱动版本匹配](![](/home/jack/Downloads/gpu-cuda-driver version_match.png))
 ## 1.安装Nvidia driver 
  ###   System Setting -> SoftWare&Updates-> Additions Driver ->Nvidia corporation
 
