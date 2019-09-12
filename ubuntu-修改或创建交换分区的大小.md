@@ -12,7 +12,7 @@ Swap:         991          0       991
 ## 第四：进入swap目录；
         cd /swap
 ## 第五：输入要创建交换分区命令然后回车；
-    ###   dd if=/dev/zero of=swapfile bs=1024 count=4194304
+       dd if=/dev/zero of=swapfile bs=1024 count=4194304
        可以看到如下内容:
 
        记录了1029000+0 的读入
@@ -23,14 +23,14 @@ Swap:         991          0       991
        -rw-r--r-- 1 root root 1005M 2010-01-02 14:35 swapfile
 
 ## 第六：输入命令       mkswap swapfile 可以看到下面内容：
-     ###   mkswap: swapfile: warning: don't erase bootbits sectors
+        mkswap: swapfile: warning: don't erase bootbits sectors
         on whole disk. Use -f to force.
         Setting up swapspace version 1, size = 1028996 KiB
         no label, UUID=82eda1f8-f20a-4ca0-ba21-a4bdce5b765a
 ## 第七：挂载交换分区：swapon swapfile
 如 果想卸载的话输入：swapoff swapfile
 ## 第八：再查看空间大小:free -m
-         ###    total       used       free     shared    buffers     cached
+             total       used       free     shared    buffers     cached
 Mem:          1002        980         21          0         13        738
 -/+ buffers/cache:        229        773
 Swap:         1899          0       1899
