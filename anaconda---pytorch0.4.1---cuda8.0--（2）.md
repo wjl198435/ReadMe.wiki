@@ -17,8 +17,15 @@ custom_channels:
   pytorch: https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud
 
 ```
-
-## 3.导入环境：
+## 3.pip China source
+    vim ~/.pip/pip.conf
+  ```
+[global]
+timeout = 6000
+index-url = https://pypi.tuna.tsinghua.edu.cn/simple
+trusted-host = pypi.tuna.tsinghua.edu.cn
+  ```
+## 4.导入环境：
   ### conda env create -f python36_pytorch0.4.1_cuda8.0.yml 
   ### python36_pytorch0.4.1_cuda8.0.yml 文件内容如下：
 ```
