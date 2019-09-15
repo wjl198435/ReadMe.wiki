@@ -25,7 +25,10 @@ timeout = 6000
 index-url = https://pypi.tuna.tsinghua.edu.cn/simple
 trusted-host = pypi.tuna.tsinghua.edu.cn
   ```
-## 4.导入环境：
+## 4.wacht cudn
+    watch  -n 0.1 nvidia-smi
+
+## 5.导入环境：
   ### conda env create -f python36_pytorch0.4.1_cuda8.0.yml 
   ### python36_pytorch0.4.1_cuda8.0.yml 文件内容如下：
 ```
@@ -92,5 +95,7 @@ dependencies:
 prefix: /home/jack/anaconda3/envs/CenterNet
 
 ```
+
+
 
 
