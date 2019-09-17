@@ -1,3 +1,7 @@
+https://blog.csdn.net/yuanziwoxin/article/details/92828577
+
+
+
 ## 0、Ubuntu14 安装Docker(测试可行能上网)(https://blog.csdn.net/chszs/article/details/47122005)
       一旦以上需求都满足了，就可以开始安装Docker。
       Docker最早只支持Ubuntu，后来有了CentOS和其它RedHat相关的发布包。安装很简单，执行命令：
