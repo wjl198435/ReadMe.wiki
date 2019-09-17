@@ -3,7 +3,7 @@
       Docker最早只支持Ubuntu，后来有了CentOS和其它RedHat相关的发布包。安装很简单，执行命令：
       #apt-get -y install docker.io
 
-##. 0.1、创建链接
+## 0.1、创建链接
     创建软链接
 
       #ln -sf /usr/bin/docker.io /usr/local/bin/docker
