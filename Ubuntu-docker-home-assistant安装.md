@@ -14,5 +14,8 @@
    ``` 
    {
       "registry-mirrors": ["http://hub-mirror.c.163.com"]
-   }
+   }   
   ```
+
+## 6.下载docker镜像
+      docker run --init -d --name="home-assistant" -e "TZ=America/New_York" -v /home/jack/Work/homeassistant/conf:/config --net=host homeassistant/home-assistant:stable
