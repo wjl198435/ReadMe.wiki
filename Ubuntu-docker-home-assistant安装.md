@@ -1,12 +1,13 @@
 ## 0、Ubuntu14 安装Docker(测试可行能上网)(https://blog.csdn.net/chszs/article/details/47122005)
-    一旦以上需求都满足了，就可以开始安装Docker。Docker最早只支持Ubuntu，后来有了CentOS和其它RedHat相关的发布包。安装很简单，执行命令：
-   # apt-get -y install docker.io
+      一旦以上需求都满足了，就可以开始安装Docker。
+      Docker最早只支持Ubuntu，后来有了CentOS和其它RedHat相关的发布包。安装很简单，执行命令：
+      #apt-get -y install docker.io
 
 ##. 0.1、创建链接
     创建软链接
 
-    # ln -sf /usr/bin/docker.io /usr/local/bin/docker
-    # sed -i '$acomplete -F _docker docker' /etc/bash_completion.d/docker
+      #ln -sf /usr/bin/docker.io /usr/local/bin/docker
+      #sed -i '$acomplete -F _docker docker' /etc/bash_completion.d/docker
 
 ## 1.获取最新版本的 Docker 安装包(安装后不能上网)
     docker安装:
