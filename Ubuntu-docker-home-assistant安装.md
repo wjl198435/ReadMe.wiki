@@ -1,9 +1,36 @@
 ## 1.获取最新版本的 Docker 安装包
     docker安装:
-         wget -qO- https://get.docker.com/ | sh
-    docker-compose安装: 
+          0.由于apt官方库里的docker版本可能比较旧，所以先卸载可能存在的旧版本：
+            sudo apt-get remove docker docker-engine docker-ce docker.io
+          1. 更新apt包索引：
+            sudo apt-get update
+          2.安装以下包以使apt可以通过HTTPS使用存储库（repository）：
+            sudo apt-get install -y apt-transport-https ca-certificates curl software-properties-common
+          3. 添加Docker官方的GPG密钥：
+            curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+          4.使用下面的命令来设置stable存储库：
+            sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
+          5.再更新一下apt包索引：
+             sudo apt-get update  
+          6.安装最新版本的Docker CE：
+             sudo apt-get install -y docker-ce
+          7.验证
+             sudo docker run hello-world
+##    docker-compose安装: 
        sudo curl -L "https://github.com/docker/compose/releases/download/1.24.1/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
        sudo chmod +x /usr/local/bin/docker-compose
+      卸载
+        sudo rm /usr/local/bin/docker-compose
+     
+      基础命令
+        需要在 docker-compose.yml 所在文件夹中执行命令
+        使用 docker-compose 部署项目的简单步骤
+        停止现有 docker-compose 中的容器：docker-compose down
+        重新拉取镜像：docker-compose pull
+        后台启动 docker-compose 中的容器：docker-compose up -d
+
+      
+sudo rm /usr/local/bin/docker-compose
 ## 2.允许非root 用户使用：
      sudo usermod -aG docker <jack>
 
