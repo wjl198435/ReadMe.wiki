@@ -1,5 +1,6 @@
 ## 1.获取最新版本的 Docker 安装包
-     wget -qO- https://get.docker.com/ | sh
+     docker: wget -qO- https://get.docker.com/ | sh
+     docker-compose: curl -s https://raw.githubusercontent.com/jy1779/docker/master/install/install_docker-compose.sh | bash
 ## 2.允许非root 用户使用：
      sudo usermod -aG docker <jack>
 
