@@ -17,6 +17,7 @@ https://blog.csdn.net/chengyq116/article/details/93765723
 ```
 ## To remove CUDA Toolkit:
 ### $ sudo apt-get --purge remove "*cublas*" "cuda*"
+    sudo apt-get autoremove --purge "cuda*" 更干净删除
 ## To remove NVIDIA Drivers:
 ### $ sudo apt-get --purge remove "*nvidia*"
 
