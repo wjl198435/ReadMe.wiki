@@ -9,7 +9,7 @@
 
 
 ### 异步任务实现:
-    ```
+```
         def turn_off(self):
         """Turn off camera."""
         raise NotImplementedError()
