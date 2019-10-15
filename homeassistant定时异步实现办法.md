@@ -19,3 +19,6 @@
         """Turn off camera."""
         return self.hass.async_add_job(self.turn_off)
 ```
+
+### 4.异步执行:
+    await hass.async_add_executor_job(_write_image, snapshot_file, image)
