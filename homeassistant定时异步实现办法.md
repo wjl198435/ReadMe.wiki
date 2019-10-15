@@ -4,5 +4,5 @@
         source = await camera.stream_source()
     3.hass.helpers.event.async_track_time_interval(update_tokens, TOKEN_CHANGE_INTERVAL)
 
-###参考用法:
+### 参考用法:
     /Users/wangjinliang/Work/HomeAssistant/home-assistant/homeassistant/components/camera/__init__.py
