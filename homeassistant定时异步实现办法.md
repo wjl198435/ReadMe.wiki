@@ -6,3 +6,16 @@
 
 ### 参考用法:
     /Users/wangjinliang/Work/HomeAssistant/home-assistant/homeassistant/components/camera/__init__.py
+
+
+### 异步任务实现:
+    ```
+        def turn_off(self):
+        """Turn off camera."""
+        raise NotImplementedError()
+
+    @callback
+    def async_turn_off(self):
+        """Turn off camera."""
+        return self.hass.async_add_job(self.turn_off)
+```
